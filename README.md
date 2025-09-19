@@ -1,1 +1,9 @@
 # student-portal-application
+
+Bhaskar
+
+ADITYA DEGREE COLLEGE
+
+BSC COMPUTER SCINCE
+
+SUC CODE 2353410020
